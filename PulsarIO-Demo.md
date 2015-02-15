@@ -8,7 +8,7 @@ PulsarIODemo demonstrates the visualization solution for data analyzing.
 ### How to run the PulsarIODemo
 **Pre-Request:**
 * Make sure you've followed [GetStarted](./Get-Started) and all the components are running in the pipeline  
-* Please create an Twitter account before running the below docker if you don't have one
+* Create an Twitter account before running the below docker if you don't have one
 
 **Approach 1 : Run demo through docker hub**  
 
