@@ -1,5 +1,3 @@
-## Welcome to the PulsarIODemo!
-
 PulsarIODemo demonstrates the visualization solution for data analyzing. 
 
 ### PulsarIODemo components  
