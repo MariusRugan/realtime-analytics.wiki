@@ -6,7 +6,7 @@ PulsarIODemo demonstrates the visualization solution for data analyzing.
 
 ### How to run the PulsarIODemo
 **Pre-Request:**
-Make sure you've followed [GetStarted](https://github.corp.ebay.com/Yellowstone/PulsarIO/wiki/Get-Started) and all the components are running in the pipeline  
+Make sure you've followed [GetStarted](./Get-Started) and all the components are running in the pipeline  
 
 1. Git clone PulsarIODemo 
 2. Maven build  
