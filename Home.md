@@ -103,7 +103,7 @@ Pulsar has been deployed in production at eBay and is processing all user behavi
 
 [**Get started**](Get Started) to explore the Pulsar pipeline and start contributing. 
 
-Please feel free to reach out to **GoPulsar@googlegroups.com** for any Pulsar related questions.
+Please feel free to reach out to **Pulsar@googlegroups.com** for any Pulsar related questions.
 
 # Key Contributors
 * Sharad Murthy 
