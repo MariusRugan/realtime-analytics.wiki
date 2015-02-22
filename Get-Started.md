@@ -15,7 +15,7 @@ Pulsar pipeline is built on top of the [Jetstream](../../jetstream/wiki) framewo
 
 1. MetricService - This provide metrics for the metrics dashboard
 1. MetricUI - This is a dashboard to visualize the metrics
-1. TwitterSample - This is an app which use twitter sample api to feed events into the pipeline.
+1. TwitterSample - This is an app which use twitter sample api to feed events into the pipeline. It depended on twitter4j and feed sampled twitter feed to the pipeline.
 
 See [detail](PulsarIO-Demo)
 
