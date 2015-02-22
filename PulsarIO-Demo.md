@@ -2,9 +2,11 @@ PulsarIODemo demonstrates the visualization solution for data analyzing.
 
 # Data Feeding
 We have some demo data feed into the pipeline and MetricCalculator does the aggregation and persistent the metrics into Cassandra.  
+
 1. In collector application, there is one processor push mocked PulsarRawEvent into pipeline and go through collector->sessionization->distributor->MetricCalculator  
    Pause traffic: http://HOST:8002/Event/Processor/EventGenerator/?pause  
    Start traffic: http://HOST:8002/Event/Processor/EventGenerator/?start  
+
 2. In TwitterSample application, it will listen on the twitter messages and push the data into MetricCalculator directly. 
 
 # Report
