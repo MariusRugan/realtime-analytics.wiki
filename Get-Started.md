@@ -47,7 +47,7 @@ All the external dependencies also be dockerized or use existed docker image on 
 The zookeeper server info can be overwritten by the environment variable JETSTREAM_ZKSERVER_HOST, JETSTREAM_ZKSERVER_PORT.
 The mongo url can be overwritten by the environment variable JETSTREAM_MONGOURL. 
 The JVM options can be overwritten by using environment variable JETSTREAM_JAVA_OPTS.
-The kafka server info can be overwritten by using environment variable PULSAR_KAFKA_ZK and PULSAR_KAFKA_BORKERS.
+The kafka server info can be overwritten by using environment variable PULSAR_KAFKA_ZK and PULSAR_KAFKA_BROKERS.
 The Cassandra server info can be overwritten by using environment variable PULSAR_CASSANDRA.
 
 ## Single node deployment
@@ -173,14 +173,14 @@ On distributed environment, when run pulsar app, it should pass the zkserver and
 **Start config app and replay app:**
 
 1. Run Config server: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -t "jetstream/config"
-1. Run Replay app: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_ZK="kafkazkconn" -e PULSAR_KAFKA_BORKERS="kafkaborkers" -t "pulsar/replay"
+1. Run Replay app: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_ZK="kafkazkconn" -e PULSAR_KAFKA_BROKERS="kafkaborkers" -t "pulsar/replay"
 
 **Start pipeline apps:**
 
-1. Run Collector: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BORKERS="kafkaborkers" -t "pulsar/collector"
-1. Run Sessionizer: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BORKERS="kafkaborkers" -t "pulsar/sessionizer"
-1. Run Distributor: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BORKERS="kafkaborkers" -t "pulsar/distributor"
-1. Run Metriccalculator: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BORKERS="kafkaborkers" -e PULSAR_CASSANDRA="cassandraseeds" -t "pulsar/metriccalculator"
+1. Run Collector: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BROKERS="kafkaborkers" -t "pulsar/collector"
+1. Run Sessionizer: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BROKERS="kafkaborkers" -t "pulsar/sessionizer"
+1. Run Distributor: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BROKERS="kafkaborkers" -t "pulsar/distributor"
+1. Run Metriccalculator: sudo docker run -d --net=host -e JETSTREAM_ZKSERVER_HOST="zkserverip" -e JETSTREAM_MONGOURL="mongo://mongoserverip:27017/config" -e PULSAR_KAFKA_BROKERS="kafkaborkers" -e PULSAR_CASSANDRA="cassandraseeds" -t "pulsar/metriccalculator"
 
 **Start demo apps:**
 
