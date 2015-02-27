@@ -3,14 +3,24 @@ PulsarIODemo gives an example of the visualization solution for data analyzing.
 # Pre-Request
 Please set up your pipeline following [Get-Started](../Get-Started)
 
-# Data Feeding
-We have some demo data feed into the pipeline and MetricCalculator does the aggregation and persistent the metrics into Cassandra.  
+# User-behavior analytics demo
 
-1. In collector application, there is one EventGenerator processor push mocked PulsarRawEvent into pipeline and go through collector->sessionization->distributor->MetricCalculator  
-   Pause traffic: http://HOST:8002/Event/Processor/EventGenerator/?pause  
-   Start traffic: http://HOST:8002/Event/Processor/EventGenerator/?start  
+There is an emulator which emulate user click event and send to the pipeline collectore, then after the sessionization, distributor, metrics calculator do the metrics aggregation on various dimensions and store it on metrics store and also push the metrics via web socket. 
 
-2. In TwitterSample application, it will listen on the twitter messages and push the data into MetricCalculator directly. 
+![Screenshot](images/Real-time.png)
+
+**Control the simulator**
+
+The simultor is embedded on the collecotor, it can be controlled via below url:
+
+* Pause traffic: http://HOST:port/Event/Processor/EventGenerator/?pause  
+* Start traffic: http://HOST:port/Event/Processor/EventGenerator/?start  
+
+# Twitter demo
+
+It receive twitter sample feed and convert it to the Jetstream Event and flow it in to the distributor, then do aggregation on the hashtag and country in the metrics calculator. It require twitter OAUTH token to run the twitter sample app.
+
+![Screenshot](images/twittersample.png)
 
 # Dashboard
 
