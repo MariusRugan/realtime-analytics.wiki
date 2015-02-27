@@ -12,12 +12,10 @@ We have some demo data feed into the pipeline and MetricCalculator does the aggr
 
 2. In TwitterSample application, it will listen on the twitter messages and push the data into MetricCalculator directly. 
 
-# Components
-MetricService - http://<hostname>:8006  
-MetricUI - http://<hostname>:8007, Dashboard port: http://<hostname>:8088  
-TwitterSample - http://<hostname>:8008  
-
 # Dashboard
+
+Dashboard url: http://<hostname>:8088  
+
 1. Realtime tab  
    In this tab, you will see the past **5 minutes** event aggregation count trend and break down list chat and pie chat based on country/browser/OS dimension **in real-time mode (10s refresh)**.  
    Demo data is coming from Collector EventGenerator processor and going through collector->sessionization->distributor->MetricCalculator.  
