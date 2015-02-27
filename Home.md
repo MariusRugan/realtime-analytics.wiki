@@ -107,7 +107,7 @@ Please feel free to reach out to **Pulsar@googlegroups.com** for any Pulsar rela
 
 # Key Contributors
 * Sharad Murthy 
-* Tong Ng
+* Tony Ng
 * Bhaven Avalani
 * Xinglang Wang
 * Ken Wang
