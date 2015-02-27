@@ -5,7 +5,7 @@ Please set up your pipeline following [Get-Started](../Get-Started)
 
 # User-behavior analytics demo
 
-There is an emulator which emulate user click event and send to the pipeline collectore, then after the sessionization, distributor, metrics calculator do the metrics aggregation on various dimensions and store it on metrics store and also push the metrics via web socket. 
+There is an emulator which emulate user click event and send to the pipeline collector, the collector will do geo and device enrichment, then flow to sessionizer and do the sessionization, distributor, metrics calculator do the metrics aggregation on various dimensions and store it on metrics store and also push the metrics via web socket. 
 
 ![Screenshot](images/Real-time.png)
 
