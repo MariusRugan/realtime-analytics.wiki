@@ -19,6 +19,10 @@ Prerequisites:
 
 `192.168.0.1	cassandraserver`
 
+### Notes
+YOUR_LOCAL_IP = your local machine's ip
+PATH_TO = full path to the app
+
 ### Replay App - Application Run Configuration - name : 01 - replay
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
