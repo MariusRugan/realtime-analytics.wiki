@@ -3,7 +3,10 @@ As an alternative to the dockerized run, here's a way how to setup your project 
 Prerequisites:
 
 - Cassandra is running at cassandraserver (tested with v. 2.1.3)
-  create keyspace text here
+  setup keyspace with:
+
+  1. `wget https://raw.githubusercontent.com/pulsarIO/realtime-analytics/master/metriccalculator/pulsar.cql -O /tmp/pulsar.cql`
+  2. `cqlsh -f /data/pulsar.cql`
 
 - MongoDB is running at mongoserver (tested with v. 2.6.7)
 - Zookeeper is running at zkserver (tested with v. 3.4.6)
