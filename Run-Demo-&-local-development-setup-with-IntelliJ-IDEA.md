@@ -20,7 +20,7 @@ Prerequisites:
 
 ### Replay App - Application Run Configuration - name : 01 - replay
 
-`Main class: com.ebay.jetstream.application.JetstreamApplication`
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
 **VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Dpulsar.runtime.kafka.zk=kafkaserver:2181 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
 
@@ -39,7 +39,7 @@ Prerequisites:
 
 ### Collector App - Application Run Configuration - name : 02 - collector
 
-`Main class: com.ebay.jetstream.application.JetstreamApplication`
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
 **VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
 
