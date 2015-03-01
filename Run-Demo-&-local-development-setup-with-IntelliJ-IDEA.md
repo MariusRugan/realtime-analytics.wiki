@@ -4,14 +4,11 @@ Prerequisites:
 
 - Cassandra is running at cassandraserver (tested with v. 2.1.3)
   setup keyspace with:
-
   1. `wget https://raw.githubusercontent.com/pulsarIO/realtime-analytics/master/metriccalculator/pulsar.cql -O /tmp/pulsar.cql`
   2. `cqlsh -f /tmp/pulsar.cql`
-
 - MongoDB is running at mongoserver (tested with v. 2.6.7)
 - Zookeeper is running at zkserver (tested with v. 3.4.6)
 - Kafka is running at kafkaserver (tested with v. 2.10-0.8.1.1)
-
 
 ### Local /etc/hosts setup (assuming your services run at 192.168.0.1)
 `192.168.0.1	zkserver`
