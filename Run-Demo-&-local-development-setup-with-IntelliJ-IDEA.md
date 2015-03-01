@@ -61,7 +61,7 @@ Prerequisites:
 
 **VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
 
-**Program arguments**: `-p 8003 -n "collector app" -cv "1.0"`
+**Program arguments**: `-p 8003 -n "sessionizer app" -cv "1.0"`
 
 **Working directory**: `PATH_TO/realtime-analytics/sessionizer`
 
