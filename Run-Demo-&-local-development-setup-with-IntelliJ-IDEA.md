@@ -94,7 +94,26 @@ PATH_TO = full path to the app
 
 `MONGO_HOME = mongo://mongoserver:27017/config`
 
-**Use classpath of module**: sessionizer
+**Use classpath of module**: distributor
+
+
+### Metriccalculator App - Application Run Configuration - name : 05 - metriccalculator
+
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
+
+**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Dpulsar.runtime.cassandra=cassandraserver -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
+
+**Program arguments**: `-p 8005 -n "metriccalculator app" -cv "1.0"`
+
+**Working directory**: `PATH_TO/realtime-analytics/metriccalculator`
+
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/metriccalculator/buildsrc`
+
+`MONGO_HOME = mongo://mongoserver:27017/config`
+
+**Use classpath of module**: metriccalculator
 
 
 
