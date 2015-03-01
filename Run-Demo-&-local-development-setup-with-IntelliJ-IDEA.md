@@ -116,4 +116,24 @@ PATH_TO = full path to the app
 **Use classpath of module**: metriccalculator
 
 
+### Metriccalculator App - Application Run Configuration - name : 08 - metriccalculator
+*unfortunately, atm, has to be done in another ide project as Demo doesn't have parent dependencies to realtime-analytics project'*
+
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
+
+**VM options**: `-Dpulsar.runtime.cassandra=cassandraserver -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
+
+**Program arguments**: `-p 8006 -n "metricservice app" -cv "1.0"`
+
+**Working directory**: `PATH_TO/realtime-analytics/Demo/metricservice`
+
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/Demo/metricservice/buildsrc`
+
+`MONGO_HOME = mongo://mongoserver:27017/config`
+
+**Use classpath of module**: metricservice
+
+
 
