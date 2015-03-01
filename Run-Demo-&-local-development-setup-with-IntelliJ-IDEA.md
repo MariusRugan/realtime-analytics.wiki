@@ -6,7 +6,7 @@ Prerequisites:
   setup keyspace with:
 
   1. `wget https://raw.githubusercontent.com/pulsarIO/realtime-analytics/master/metriccalculator/pulsar.cql -O /tmp/pulsar.cql`
-  2. `cqlsh -f /data/pulsar.cql`
+  2. `cqlsh -f /tmp/pulsar.cql`
 
 - MongoDB is running at mongoserver (tested with v. 2.6.7)
 - Zookeeper is running at zkserver (tested with v. 3.4.6)
