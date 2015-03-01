@@ -143,7 +143,7 @@ unfortunately, atm, has to be done in another ide project as Demo doesn't have p
 
 ### 08 - Metriccalculator App
 
-** Application Run Configuration** 
+**Application Run Configuration** 
 
 **name**: 08 - metricservice
 
