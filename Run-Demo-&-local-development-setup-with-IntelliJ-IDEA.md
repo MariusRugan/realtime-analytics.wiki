@@ -25,7 +25,7 @@ PATH_TO = full path to the app
 
 ## Project realtime-analytics##
 
-### Replay App - 
+### 01 - Replay App
 
 **Application Run Configuration**
 
@@ -48,7 +48,10 @@ PATH_TO = full path to the app
 **Use classpath of module**: replay
 
 
-### Collector App - Application Run Configuration - name : 02 - collector
+### 02 - Collector App
+
+**Application Run Configuration**
+**name**: 02 - collector
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
