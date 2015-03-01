@@ -25,7 +25,11 @@ PATH_TO = full path to the app
 
 ## Project realtime-analytics##
 
-### Replay App - Application Run Configuration - name : 01 - replay
+### Replay App - 
+
+**Application Run Configuration**
+
+**name**: 01 - replay
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
