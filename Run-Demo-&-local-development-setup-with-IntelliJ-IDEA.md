@@ -74,7 +74,7 @@ Prerequisites:
 **Use classpath of module**: sessionizer
 
 
-### Distributor App - Application Run Configuration - name : 03 - distributor
+### Distributor App - Application Run Configuration - name : 04 - distributor
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
