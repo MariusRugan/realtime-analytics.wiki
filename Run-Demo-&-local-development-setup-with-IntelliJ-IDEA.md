@@ -22,25 +22,33 @@ Prerequisites:
 
 `Main class: com.ebay.jetstream.application.JetstreamApplication`
 
-VM options:
-`
--Dpulsar.runtime.kafka.brokers=kafkaserver:9092
--Dpulsar.runtime.kafka.zk=kafkaserver:2181
--Djetstream.runtime.zkserver.host=zkserver
--Djetstream.runtime.zkserver.port=2181
--Djetstream.runtime.netmask=YOUR_LOCAL_IP/24
-`
+**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Dpulsar.runtime.kafka.zk=kafkaserver:2181 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
 
-Program arguments: -p 8001 -n "replay pulsar app" -cv "1.0"
+**Program arguments**: -p 8001 -n "replay pulsar app" -cv "1.0"
+
+**Working directory**: `PATH_TO/realtime-analytics/replay`
+
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/replay/buildsrc`
+
+`MONGO_HOME = mongo://mongoserver:27017/config`
+
+**Use classpath of module**: replay
 
 
-Working directory: PATH_TO/realtime-analytics/replay
+### Collector App - Application Run Configuration - name : 02 - collector
 
+`Main class: com.ebay.jetstream.application.JetstreamApplication`
 
-Environment variables: 
+**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
 
-JETSTREAM_HOME = PATH_TO/realtime-analytics/replay/buildsrc
+**Program arguments**: `-p 8002 -n "collector app" -cv "1.0"`
 
-MONGO_HOME = mongo://mongoserver:27017/config
+**Working directory**: `PATH_TO/realtime-analytics/collector`
 
-Use classpath of module: replay
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/collector/buildsrc`
+
+**Use classpath of module**: collector
