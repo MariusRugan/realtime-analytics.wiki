@@ -51,6 +51,7 @@ PATH_TO = full path to the app
 ### 02 - Collector App
 
 **Application Run Configuration**
+
 **name**: 02 - collector
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
@@ -68,7 +69,11 @@ PATH_TO = full path to the app
 **Use classpath of module**: collector
 
 
-### Sessionizer App - Application Run Configuration - name : 03 - sessionizer
+### 03 - Sessionizer App
+
+**Application Run Configuration**
+
+**name**: 03 - sessionizer
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
@@ -87,7 +92,11 @@ PATH_TO = full path to the app
 **Use classpath of module**: sessionizer
 
 
-### Distributor App - Application Run Configuration - name : 04 - distributor
+### 04 - Distributor App 
+
+**Application Run Configuration**
+
+**name**: 04 - distributor
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
@@ -106,7 +115,11 @@ PATH_TO = full path to the app
 **Use classpath of module**: distributor
 
 
-### Metriccalculator App - Application Run Configuration - name : 05 - metriccalculator
+### 05- Metriccalculator App
+
+**Application Run Configuration**
+
+**name**: 05 - metriccalculator
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
@@ -128,7 +141,11 @@ PATH_TO = full path to the app
 ### Notes for apps 08,09,10
 unfortunately, atm, has to be done in another ide project as Demo doesn't have parent dependencies to realtime-analytics project'
 
-### Metriccalculator App - Application Run Configuration - name : 08 - metricservice
+### 08 - Metriccalculator App
+
+** Application Run Configuration** 
+
+**name**: 08 - metricservice
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
@@ -147,7 +164,11 @@ unfortunately, atm, has to be done in another ide project as Demo doesn't have p
 **Use classpath of module**: metricservice
 
 
-### MetricUI App - Application Run Configuration - name : 09 - metricUI
+### 09 - MetricUI App
+
+**Application Run Configuration**
+
+**name**: 09 - metricUI
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
@@ -166,7 +187,10 @@ unfortunately, atm, has to be done in another ide project as Demo doesn't have p
 **Use classpath of module**: metricUI
 
 
-### Twitter Sample App - Application Run Configuration - name : 10 - twittersample
+### 10 - Twitter Sample App
+**Application Run Configuration**
+
+**name**: 10 - twittersample
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
