@@ -116,8 +116,10 @@ PATH_TO = full path to the app
 **Use classpath of module**: metriccalculator
 
 
-### Metriccalculator App - Application Run Configuration - name : 08 - metriccalculator
-*unfortunately, atm, has to be done in another ide project as Demo doesn't have parent dependencies to realtime-analytics project'*
+### Notes for apps 08,09,10
+unfortunately, atm, has to be done in another ide project as Demo doesn't have parent dependencies to realtime-analytics project'
+
+### Metriccalculator App - Application Run Configuration - name : 08 - metricservice
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
@@ -136,4 +138,40 @@ PATH_TO = full path to the app
 **Use classpath of module**: metricservice
 
 
+### MetricUI App - Application Run Configuration - name : 09 - metricUI
+
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
+
+**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Dpulsar.runtime.kafka.zk=kafkaserver:2181 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24 -Dpulsar.runtime.cassandra=cassandraserver`
+
+**Program arguments**: `-p 8007 -n "metricUI" -cv "1.0"`
+
+**Working directory**: `PATH_TO/realtime-analytics/Demo/metricUI`
+
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/Demo/metricUI/buildsrc`
+
+`MONGO_HOME = mongo://mongoserver:27017/config`
+
+**Use classpath of module**: metricUI
+
+
+### Twitter Sample App - Application Run Configuration - name : 10 - twittersample
+
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
+
+**VM options**: `-Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24 -Dtwitter4j.oauth.consumerKey="XYZ" -Dtwitter4j.oauth.consumerSecret="XYZ" -Dtwitter4j.oauth.accessToken="XYZ" -Dtwitter4j.oauth.accessTokenSecret="XYZ"`
+
+**Program arguments**: `-p 8008 -n "twittersample app" -cv "1.0"`
+
+**Working directory**: `PATH_TO/realtime-analytics/Demo/twittersample`
+
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/Demo/twittersample/buildsrc`
+
+`MONGO_HOME = mongo://mongoserver:27017/config`
+
+**Use classpath of module**: twittersample
 
