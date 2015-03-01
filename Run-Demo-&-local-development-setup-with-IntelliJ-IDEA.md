@@ -23,6 +23,8 @@ Prerequisites:
 YOUR_LOCAL_IP = your local machine's ip
 PATH_TO = full path to the app
 
+## Project realtime-analytics##
+
 ### Replay App - Application Run Configuration - name : 01 - replay
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
@@ -115,7 +117,7 @@ PATH_TO = full path to the app
 
 **Use classpath of module**: metriccalculator
 
-
+## Project Demo ##
 ### Notes for apps 08,09,10
 unfortunately, atm, has to be done in another ide project as Demo doesn't have parent dependencies to realtime-analytics project'
 
