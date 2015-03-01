@@ -12,8 +12,11 @@ Prerequisites:
 
 ### Local /etc/hosts setup (assuming your services run at 192.168.0.1)
 `192.168.0.1	zkserver`
+
 `192.168.0.1	mongoserver`
+
 `192.168.0.1	kafkaserver`
+
 `192.168.0.1	cassandraserver`
 
 ### Replay App - Application Run Configuration - name : 01 - replay
