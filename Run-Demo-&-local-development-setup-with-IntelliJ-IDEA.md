@@ -74,5 +74,23 @@ Prerequisites:
 **Use classpath of module**: sessionizer
 
 
+### Distributor App - Application Run Configuration - name : 03 - distributor
+
+**Main class**: `com.ebay.jetstream.application.JetstreamApplication`
+
+**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24`
+
+**Program arguments**: `-p 8004 -n "distributor app" -cv "1.0"`
+
+**Working directory**: `PATH_TO/realtime-analytics/distributor`
+
+**Environment variables**: 
+
+`JETSTREAM_HOME = PATH_TO/realtime-analytics/distributor/buildsrc`
+
+`MONGO_HOME = mongo://mongoserver:27017/config`
+
+**Use classpath of module**: sessionizer
+
 
 
