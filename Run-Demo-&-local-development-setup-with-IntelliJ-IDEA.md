@@ -9,28 +9,33 @@ Prerequisites:
 - Zookeeper is running at zkserver (tested with v. 3.4.6)
 - Kafka is running at kafkaserver (tested with v. 2.10-0.8.1.1)
 
-Local /etc/hosts setup
+
+### Local /etc/hosts setup (assuming your services run at 192.168.0.1)
+`
 192.168.0.1	zkserver
 192.168.0.1	mongoserver
 192.168.0.1	kafkaserver
 192.168.0.1	cassandraserver
+`
 
+### Replay App - Application Run Configuration - name : 01 - replay
 
-1. Replay App - Application Run Configuration - name : 01 - 
+`Main class: com.ebay.jetstream.application.JetstreamApplication`
 
-Main class: com.ebay.jetstream.application.JetstreamApplication
-
-VM options: 
-
+VM options:
+`
 -Dpulsar.runtime.kafka.brokers=kafkaserver:9092
 -Dpulsar.runtime.kafka.zk=kafkaserver:2181
 -Djetstream.runtime.zkserver.host=zkserver
 -Djetstream.runtime.zkserver.port=2181
 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24
+`
 
 Program arguments: -p 8001 -n "replay pulsar app" -cv "1.0"
 
+
 Working directory: PATH_TO/realtime-analytics/replay
+
 
 Environment variables: 
 
