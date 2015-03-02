@@ -50,6 +50,8 @@ The JVM options can be overwritten by using environment variable JETSTREAM_JAVA_
 The kafka server info can be overwritten by using environment variable PULSAR_KAFKA_ZK and PULSAR_KAFKA_BROKERS.
 The Cassandra server info can be overwritten by using environment variable PULSAR_CASSANDRA.
 
+If you don't want to use docker, you can follow this [Setup local development](Run-Demo-&-local-development-setup-with-IntelliJ-IDEA) to run it in IDE.
+
 ## Single node deployment
 
 Inside one docker host, each docker container instance can use the virtual network to communicate each other. It can use the docker link functionality.
