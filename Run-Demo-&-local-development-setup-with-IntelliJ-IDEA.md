@@ -138,8 +138,6 @@ PATH_TO = full path to the app
 **Use classpath of module**: metriccalculator
 
 ## Project Demo ##
-### Notes for apps 08,09,10
-unfortunately, atm, has to be done in another ide project as Demo doesn't have parent dependencies to realtime-analytics project'
 
 ### 08 - Metriccalculator App
 
