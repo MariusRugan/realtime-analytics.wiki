@@ -37,7 +37,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: -p 8001 -n "replay pulsar app" -cv "1.0"
 
-**Working directory**: `PATH_TO/realtime-analytics/replay`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -60,7 +60,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: `-p 8002 -n "collector app" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/collector`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -81,7 +81,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: `-p 8003 -n "sessionizer app" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/sessionizer`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -104,7 +104,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: `-p 8004 -n "distributor app" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/distributor`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -127,7 +127,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: `-p 8005 -n "metriccalculator app" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/metriccalculator`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -151,7 +151,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: `-p 8006 -n "metricservice app" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/Demo/metricservice`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -170,11 +170,11 @@ PATH_TO = full path to the app
 
 **Main class**: `com.ebay.jetstream.application.JetstreamApplication`
 
-**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Dpulsar.runtime.kafka.zk=kafkaserver:2181 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24 -Dpulsar.runtime.cassandra=cassandraserver`
+**VM options**: `-Dpulsar.runtime.kafka.brokers=kafkaserver:9092 -Dpulsar.runtime.kafka.zk=kafkaserver:2181 -Djetstream.runtime.zkserver.host=zkserver -Djetstream.runtime.zkserver.port=2181 -Djetstream.runtime.netmask=YOUR_LOCAL_IP/24 -Dpulsar.runtime.cassandra=cassandraserver -Dmetriccalculator.port=8005`
 
 **Program arguments**: `-p 8007 -n "metricUI" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/Demo/metricUI`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
@@ -196,7 +196,7 @@ PATH_TO = full path to the app
 
 **Program arguments**: `-p 8008 -n "twittersample app" -cv "1.0"`
 
-**Working directory**: `PATH_TO/realtime-analytics/Demo/twittersample`
+**Working directory**: `$MODULE_DIR$`
 
 **Environment variables**: 
 
